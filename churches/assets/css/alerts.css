@@ -1,0 +1,36 @@
+img {
+  display: block;
+  margin: auto;
+}
+
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid;
+}
+
+.markdown-alert-note {
+  border-color: #0969da;
+  background-color: #ddf4ff;
+}
+
+.markdown-alert-tip {
+  border-color: #1a7f37;
+  background-color: #dcffe4;
+}
+
+.markdown-alert-info {
+  border-color: #8250df;
+  background-color: #f6f0ff;
+}
+
+.markdown-alert-question {
+  border-color: #808080;
+  background-color: #e0e0e0;
+}
+
+.markdown-alert-quote {
+  border-color: #cf222e;
+  background-color: #ffebe9;
+}
+
